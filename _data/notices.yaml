@@ -406,3 +406,12 @@
   date: 2026-09-04 12:00:00Z
   text: This plugin has been abandoned by its maintainer and you should uninstall it. It has been replaced by the bundled Custom Control Manager Plugin since OctoPrint 1.11.0.
   link: https://docs.octoprint.org/en/main/bundledplugins/customcontrolmanager.html
+- plugin: webdavbackup
+  pluginversions: ["<1.1.0"]
+  versions: ["0.0.1", "0.1.0", "0.2.0", "0.2.1", "0.3.0", "0.4.0", "0.5.0", "0.5.1", "0.6.0", "1.0.0"]
+  date: 2026-11-29 14:00:00Z
+  text:
+    Version 1.1.0 of this plugin is available from a new maintainer, but your version still looks for updates at the
+    repository of the old maintainer. Please re-install the plugin from the repository to update and keeping your
+    settings. The release notes of the version by the new maintainer can be found at the "Read more..." link below.
+  link: https://github.com/mkevenaar/OctoPrint-WebDavBackup/releases/tag/1.1.0
