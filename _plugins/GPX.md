@@ -3,7 +3,7 @@ layout: plugin
 id: GPX
 title: GPX
 description: Use OctoPrint with s3g/x3g printers (like FlashForge and older MakerBot)
-archive: https://markwal.github.io/octoprint-download/OctoPrint-GPX.tgz
+archive: https://github.com/markwal/OctoPrint-GPX/releases/latest/download/OctoPrint-GPX.tgz
 homepage: https://github.com/markwal/OctoPrint-GPX
 source: https://github.com/markwal/OctoPrint-GPX
 author: Mark Walker
