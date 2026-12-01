@@ -3,7 +3,7 @@ layout: plugin
 
 id: layer1
 title: Layer1
-description: A full-screen touch interface for a 3.5" (480x320) Raspberry Pi screen, for any printer OctoPrint can drive.
+description: A full-screen touch interface for OctoPrint, built for small Raspberry Pi screens and just as good on a tablet or phone.
 authors:
 - Tushar Gaurav
 license: AGPLv3
