@@ -8,7 +8,7 @@ authors:
 - Tushar Gaurav
 license: AGPLv3
 
-date: 2026-12-1
+date: 2026-12-01
 
 homepage: https://layer1.nodebench.com
 source: https://github.com/tushgaurav/layer1
@@ -20,7 +20,6 @@ tags:
 - ui
 - raspberry pi
 
-# Copy from marketing/src/assets/screens/ (1440x960 PNGs of the 480x320 UI at 3x).
 screenshots:
 - url: /assets/img/plugins/layer1/home.png
   alt: Layer1 home screen while printing
@@ -28,7 +27,6 @@ screenshots:
 - url: /assets/img/plugins/layer1/files.png
   alt: Layer1 files screen
   caption: Files, with slicer thumbnails, folders and sorting.
-  caption: Nozzle and bed, with PLA, PETG, TPU and ABS presets.
 - url: /assets/img/plugins/layer1/move.png
   alt: Layer1 move screen
   caption: Jog X, Y and Z, extrude and retract.
