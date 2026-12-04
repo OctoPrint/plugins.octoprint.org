@@ -46,7 +46,9 @@ screenshots:
 featuredimage: /assets/img/plugins/SimplyPrint/showcase_feature_image.png
 
 compatibility:
-  python: ">=2.7,<4"
+  octoprint:
+  - 1.4.0
+  python: ">=3.7,<4"
 
 attributes:
 - cloud
