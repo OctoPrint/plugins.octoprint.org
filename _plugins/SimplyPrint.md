@@ -46,6 +46,13 @@ screenshots:
 featuredimage: /assets/img/plugins/SimplyPrint/showcase_feature_image.png
 
 compatibility:
+  octoprint:
+  - 1.4.0
+  os:
+  - linux
+  - windows
+  - macos
+  - freebsd
   python: ">=3.7,<4"
 
 attributes:
