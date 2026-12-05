@@ -8,7 +8,7 @@ authors:
 - Nate Henjes
 license: AGPLv3
 
-date: 2026-12-02
+date: 2026-12-05
 
 homepage: https://github.com/nhenjes/OctoPrint-PSUControl-WiZ
 source: https://github.com/nhenjes/OctoPrint-PSUControl-WiZ
