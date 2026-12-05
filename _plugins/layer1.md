@@ -103,11 +103,13 @@ from its OctoPrint printer profile.
 
 ## Setup
 
-The plugin serves the touch UI at `/plugin/layer1/`, so you can try it in any browser first.
+The plugin serves the touch UI at `/plugin/layer1/`, so you can try it first in any browser
+that's logged in to OctoPrint.
 Getting it onto the Pi's screen needs the screen driver and a kiosk service. The plugin ships
 an installer for both, so there's nothing else to download: Settings → Layer1 shows the one
 command to run on the Pi, and whether the screen is set up and paired. See the
 [docs](https://layer1.nodebench.com/docs).
 
-Slicer thumbnails come from the
-[PrusaSlicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/) plugin.
+Slicer thumbnails come from OctoPrint itself, which reads them from the G-code. Thumbnails
+from the [Slicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/)
+plugin are shown too.
