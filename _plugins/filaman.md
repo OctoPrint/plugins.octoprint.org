@@ -27,6 +27,9 @@ compatibility:
   octoprint:
   - 1.10.0
   python: ">=3.9,<4"
+
+attributes:
+- ai-developed
 ---
 
 FilaMan connects OctoPrint to your [FilaMan](https://www.filaman.app) filament
@@ -39,6 +42,10 @@ let OctoPrint book the filament every print uses.
   automatically.
 - Optional pre-print check for too little filament, spool suggestion from a FilaMan scale, and
   moving spools to a FilaMan location on select/deselect.
+
+#### Languages
+
+English and German.
 
 #### Requirements
 
