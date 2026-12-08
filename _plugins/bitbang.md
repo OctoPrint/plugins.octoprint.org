@@ -3,7 +3,7 @@ layout: plugin
 
 id: bitbang
 title: BitBang
-description: Remote OctoPrint access with live H.264 video via BitBang WebRTC. No account, no port forwarding, one shareable link.
+description: Remote OctoPrint access with live H.264 video via bitBang WebRTC. No account, no port forwarding, one shareable link. Read the setup steps on the plugin page first -- 32-bit OctoPi needs a one-time rebuild.
 authors:
 - Rich LeGrand
 license: MIT
