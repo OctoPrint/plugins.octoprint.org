@@ -68,6 +68,9 @@ compatibility:
 
 
   python: '>=3.7,<4'
+
+attributes:
+- ai-developed
 ---
 
 # Better Grbl Support Plugin for Octoprint
