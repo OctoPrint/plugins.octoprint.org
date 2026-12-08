@@ -38,6 +38,8 @@ screenshots:
 
 featuredimage: /assets/img/plugins/systemcommandeditor/editor.png
 
+attributes:
+- ai-developed
 ---
 
 Add, edit, reorder and group the commands in OctoPrint's System menu, the power icon in the navigation bar,
