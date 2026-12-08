@@ -47,7 +47,7 @@ compatibility:
   # OctoPrint versions being supported.
 
   octoprint:
-  - 1.3.10
+  - 1.4.0
 
   # List of compatible operating systems
   #
