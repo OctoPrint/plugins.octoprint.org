@@ -116,6 +116,6 @@ Release candidates and development builds are available as update channels under
 
 ## Documentation
 
-* [Install guide](https://github.com/synman/OctoPrint-Bettergrblsupport/blob/master/docs/install-guide.md) — prerequisites, first start changes, update channels, uninstall
-* [Operator's guide](https://github.com/synman/OctoPrint-Bettergrblsupport/blob/master/docs/operators-guide.md) — daily use, pause modes, settings, REST API
-* [Troubleshooting](https://github.com/synman/OctoPrint-Bettergrblsupport/blob/master/docs/troubleshooting.md)
+* [Install guide](https://github.com/synman/OctoPrint-Bettergrblsupport/blob/devel/docs/install-guide.md) — prerequisites, first start changes, update channels, uninstall
+* [Operator's guide](https://github.com/synman/OctoPrint-Bettergrblsupport/blob/devel/docs/operators-guide.md) — daily use, pause modes, settings, REST API
+* [Troubleshooting](https://github.com/synman/OctoPrint-Bettergrblsupport/blob/devel/docs/troubleshooting.md)
