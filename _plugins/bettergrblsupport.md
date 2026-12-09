@@ -21,12 +21,15 @@ tags:
 - cnc
 
 screenshots:
-- url: /assets/img/plugins/bettergrblsupport/better_grbl_support_main.png
-  alt: Main UI
-  caption: Main UI
-- url: /assets/img/plugins/bettergrblsupport/better_grbl_support_settings.png
-  alt: Plugin Settings
-  caption: Plugin Settings
+- url: /assets/img/plugins/bettergrblsupport/bgs_control.png
+  alt: The Control tab during a laser job
+  caption: Machine state, jogging and Grbl commands on the Control tab, with Material Framing in the sidebar
+- url: /assets/img/plugins/bettergrblsupport/bgs_gcode_viewer.png
+  alt: A Grbl laser file in the GCode Viewer
+  caption: A Grbl file drawn in OctoPrint's GCode Viewer the way Grbl moves it
+- url: /assets/img/plugins/bettergrblsupport/bgs_settings.png
+  alt: Better Grbl Support settings
+  caption: Plugin settings
 
 featuredimage: /assets/img/plugins/bettergrblsupport/Grbl_logo.png
 
