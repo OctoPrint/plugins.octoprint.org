@@ -28,7 +28,7 @@ compatibility:
   os:
   - linux
   python: ">=2.7,<4"
-
+abandoned: https://github.com/OctoPrint/plugins.octoprint.org/issues/1540
 ---
 
 Very useful if you want to add some electronic/improvements to your printer.
