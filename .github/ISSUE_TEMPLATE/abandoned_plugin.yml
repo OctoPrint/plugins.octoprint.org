@@ -23,6 +23,7 @@ body:
         If you or someone else is open to taking over plugin maintenance, please also
         mention them.
   - type: input
+    id: which_plugin
     attributes:
       label: Which Plugin?
       description: >-

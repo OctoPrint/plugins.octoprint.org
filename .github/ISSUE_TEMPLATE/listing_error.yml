@@ -22,6 +22,7 @@ body:
             [community forums](https://community.octoprint.org), the
             [Discord server](https://discord.octoprint.org) or the plugin author instead
   - type: input
+    id: which_plugin
     attributes:
       label: Which Plugin?
       description: >-
