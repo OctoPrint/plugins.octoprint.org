@@ -15,6 +15,7 @@ body:
         getting in touch with them e.g. on their plugin's issue tracker. If this isn't fruitful or
         you do not get any reply, fill out the form below and we'll investigate.
   - type: input
+    id: which_plugin
     attributes:
       label: Which Plugin?
       description: >-
