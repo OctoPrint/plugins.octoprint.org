@@ -8,7 +8,7 @@ authors:
 - Tushar Gaurav
 license: AGPLv3
 
-date: 2026-12-01
+date: 2026-12-09
 
 homepage: https://layer1.nodebench.com
 source: https://github.com/tushgaurav/layer1
