@@ -3,34 +3,33 @@ layout: plugin
 id: webdavbackup
 title: WebDAV Backup
 description: This plugin will automatically save a copy of your OctoPrint backup to a WebDAV server upon completion.
-author: edekeijzer
+author: Maurice Kevenaar
 license: MIT
 date: 2021-01-16
-homepage: https://github.com/edekeijzer/OctoPrint-WebDavBackup
-source: https://github.com/edekeijzer/OctoPrint-WebDavBackup
-archive: https://github.com/edekeijzer/OctoPrint-WebDavBackup/archive/main.zip
+homepage: https://github.com/mkevenaar/OctoPrint-WebDavBackup
+source: https://github.com/mkevenaar/OctoPrint-WebDavBackup
+archive: https://github.com/mkevenaar/OctoPrint-WebDavBackup/releases/latest/download/release.zip
 tags:
-- Backup
-- WebDAV
-- Nextcloud
-- OwnCloud
+  - Backup
+  - WebDAV
+  - Nextcloud
+  - OwnCloud
 screenshots:
-- url: /assets/img/plugins/webdavbackup/configuration_screen.png
-  alt: Configuration screen
-  caption: Configuration screen for the plugin with Nextcloud config.
-- url: /assets/img/plugins/webdavbackup/nextcloud_content.png
-  alt: Upload result
-  caption: The resulting content in Nextcloud.
+  - url: /assets/img/plugins/webdavbackup/configuration_screen.png
+    alt: Configuration screen
+    caption: Configuration screen for the plugin with Nextcloud config.
+  - url: /assets/img/plugins/webdavbackup/nextcloud_content.png
+    alt: Upload result
+    caption: The resulting content in Nextcloud.
 featuredimage: /assets/img/plugins/webdavbackup/configuration_screen.png
 compatibility:
   octoprint:
-  - 1.5.0
-  python: ">=3,<4"
+    - 1.5.0
+  python: ">=3.8,<4"
 
 attributes:
 - cloud
 
-abandoned: https://github.com/OctoPrint/plugins.octoprint.org/issues/1485
 ---
 
 # WebDAV Backup
