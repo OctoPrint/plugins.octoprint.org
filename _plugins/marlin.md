@@ -8,7 +8,7 @@ authors:
 - Scott Lahteine
 license: GPL-3.0-or-later
 
-date: 2026-12-07
+date: 2026-12-17
 
 homepage: https://github.com/MarlinFirmware/Marlin-OctoPrint
 source: https://github.com/MarlinFirmware/Marlin-OctoPrint
