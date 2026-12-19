@@ -8,7 +8,6 @@ plugins:
   - mattacloud
   - ngrok
   - octoeverywhere
-  - octoprint-nanny
   - octorant
   - Plabric
   - polarcloud
