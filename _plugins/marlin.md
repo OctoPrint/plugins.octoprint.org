@@ -3,7 +3,7 @@ layout: plugin
 
 id: marlin
 title: Marlin
-description: Know which Marlin firmware each printer runs, get notified of new Marlin releases, and get prebuilt firmware for your printer from MarlinBuilds.
+description: Know which Marlin firmware each printer runs, get notified of new Marlin releases, get prebuilt firmware for your printer from MarlinBuilds, and set its input shapers.
 authors:
 - Scott Lahteine
 license: GPL-3.0-or-later
@@ -69,8 +69,12 @@ The **Marlin** tab gets firmware for a printer from [MarlinBuilds](https://githu
 
 - Builds that match the name your printer reports are suggested. Each build shows the board and machine name it was made for.
 - The build you choose is downloaded and its SHA-256 checksum verified.
-- **AVR boards** (`.hex` firmware) can be flashed over USB with avrdude: OctoPrint disconnects from the printer, flashes it, and reconnects. **This is experimental**: so far it has only been tested against a simulated printer. avrdude must be installed on the OctoPrint host (`sudo apt install avrdude` on OctoPi), or its path set in the plugin settings. The plugin doesn't install it.
+- **AVR boards** (`.hex` firmware) can be flashed over USB with avrdude: OctoPrint disconnects from the printer, flashes it, and reconnects. **This is experimental**: it has been tested on a real printer, but on few boards so far. avrdude must be installed on the OctoPrint host (`sudo apt install avrdude` on OctoPi), or its path set in the plugin settings. The plugin doesn't install it.
 - **Boards that update from an SD card**: save the file under the exact name the board's bootloader expects, with instructions for installing it.
+
+### Input shaping
+
+The **Marlin** tab shows the printer's input shaping settings and opens the [Marlin USB Resonance Tester](https://dbuezas.github.io/usb-Input-shaper-calibrator/) by David Buezas in its own window. The tester measures resonance with a USB accelerometer plugged into your computer (Chrome, Edge or Opera) and sends the shapers you pick back to OctoPrint. You see the G-code before anything goes to the printer. The firmware needs `FT_MOTION` or `INPUT_SHAPING_X` / `INPUT_SHAPING_Y`.
 
 Building your own configuration and managing configurations are planned for later releases.
 
@@ -80,8 +84,10 @@ The plugin connects only to GitHub, over HTTPS:
 - the GitHub API, for the list of Marlin releases (cached; checked every 24 hours by default) and the MarlinBuilds file index;
 - raw.githubusercontent.com, for firmware downloads.
 
+The Resonance Tester is a separate web page, on GitHub Pages. It opens only when you click its button; the plugin tells it which shapers the firmware has.
+
 It sends no data about you or your printers and contains no tracking. Without internet access it keeps working with what it has cached.
 
 ### Requirements
 
-OctoPrint 1.11 or newer, Python 3.7 or newer. Tested on OctoPrint 1.11.8 and 2.0.2 (Linux).
+OctoPrint 1.11 or newer, Python 3.7 or newer. Tested on OctoPrint 1.11.8 and 2.0.3 (Linux).
