@@ -120,6 +120,8 @@ A few checks each minute are enough to find a failure.
 - **Mute** stops the alerts for this print.
 - **Pause**, **Resume** and **Stop** ask for a confirmation first.
 - **Several printers** can use one chat.
+- **In your browser:** your phone or computer shows each alert as a notification, without a
+  chat service. It needs remote access.
 - **Home Assistant:** the Custom Webhook sends each alert to your automations. It also
   works with Node-RED, n8n and your own server.
 
@@ -134,12 +136,12 @@ your router and no bank card.**
 ### An address that you can remember
 
 ```text
-https://pinozcam.your-name.workers.dev/my-printer
+https://pz.your-name.workers.dev/my-printer
 ```
 
 | Part | What it is |
 |---|---|
-| `pinozcam` | always the same |
+| `pz` | the name of your gateway. You choose it in the settings. The default is `pz` |
 | `your-name` | the name of your Cloudflare account. You choose it once |
 | `my-printer` | the name of this printer. You choose it in the settings |
 {: .table .table-bordered .table-striped}
@@ -173,7 +175,7 @@ internet provider gives you a new number.
 - **It switches itself off.** Set **Turn off after** to some minutes, hours or days.
   Remote access then ends without you.
 
-### Works with the apps you know
+### Works with the apps you know, besides your browser
 
 <a href="/assets/img/plugins/pinozcam/page-iphone.jpg" data-lightbox="pinozcam" data-title="iPhone: OctoApp, OctoPod (open source) and Polymer"><img src="/assets/img/plugins/pinozcam/page-iphone.jpg" alt="OctoApp, OctoPod and Polymer on an iPhone" width="1240"></a>
 
@@ -229,12 +231,19 @@ PiNozCam does not run on Windows, Intel Macs, FreeBSD or Android (Octo4a).
 ## 🔒 Private by default
 
 The AI sends no picture anywhere, and PiNozCam collects no statistics. Pictures and printer
-data leave your network only when **you** turn on Telegram, Discord, the webhook or remote
-access. Remote access goes through your own Cloudflare account. The way is encrypted, but
-Cloudflare can read the data: this is not end-to-end encryption.
+data leave your network only when **you** turn on Telegram, Discord, the webhook, browser
+notifications or remote access, or when you press **Test** there. All these connections use TLS
+and check the certificate. Only a webhook in your own network can use `http://`.
+
+Remote access and browser notifications go through your own Cloudflare account. A notification
+then goes through the push service of your browser (Google, Apple, Mozilla or Microsoft), which
+cannot read it. All connections between your device, Cloudflare and your board are encrypted.
+Cloudflare can read all data that goes through it, for example the camera pictures and your
+commands: this is not end-to-end encryption.
 
 **If the camera picture is what matters most to you, use direct video (WebRTC).** Your board
-encrypts the video and sends it straight to you. It does not go through Cloudflare. If the
-direct way does not work, you see the normal video, which goes through Cloudflare.
+encrypts the video and sends it straight to you. It does not go through Cloudflare. Single
+pictures, for example of an alert, and the normal video do. You see the normal video until the
+direct video starts, and when the direct way does not work.
 
 [What is sent, and to whom](https://pinozcam.readthedocs.io/en/latest/#-private-by-default)
