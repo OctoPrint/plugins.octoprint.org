@@ -8,7 +8,7 @@ authors:
 - Yelinz
 license: AGPL-3.0-or-later
 
-date: 2026-12-28
+date: 2026-12-31
 
 homepage: https://github.com/Yelinz/OctoPrint-CrashResume
 source: https://github.com/Yelinz/OctoPrint-CrashResume
