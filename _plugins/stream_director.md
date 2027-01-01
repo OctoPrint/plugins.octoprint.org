@@ -12,7 +12,7 @@ date: 2027-01-01
 
 homepage: https://github.com/chadm/OctoPrint-StreamDirector
 source: https://github.com/chadm/OctoPrint-StreamDirector
-archive: https://github.com
+archive: https://github.com/chadm/OctoPrint-StreamDirector/archive/refs/heads/main.zip
 
 tags:
 - webcam
